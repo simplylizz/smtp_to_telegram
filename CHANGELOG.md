@@ -2,6 +2,10 @@
 
 Notable changes in each release. Dependency updates are not listed.
 
+## 2.2.2 - 2026-12-23
+
+Dependency updates only.
+
 ## 2.2.1 - 2026-12-08
 
 Dependency updates only.
