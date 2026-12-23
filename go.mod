@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/docker/go-units v0.5.0
 	github.com/jhillyerd/enmime/v2 v2.5.0
-	github.com/phires/go-guerrilla v1.6.7
+	github.com/phires/go-guerrilla v1.7.0
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.16.2
 	go.yaml.in/yaml/v3 v3.0.6
@@ -13,11 +13,13 @@ require (
 )
 
 require (
+	blitiri.com.ar/go/spf v1.5.1 // indirect
 	github.com/asaskevich/EventBus v0.0.0-20200907212545-49d423059eef // indirect
 	github.com/cention-sany/utf7 v0.0.0-20170124080048-26cad61bd60a // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
+	github.com/emersion/go-msgauth v0.7.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/goccy/go-json v0.12.0 // indirect
 	github.com/gogs/chardet v0.0.0-20211120154057-b7413eaefb8f // indirect
