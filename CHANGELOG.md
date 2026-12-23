@@ -2,6 +2,18 @@
 
 Notable changes in each release. Dependency updates are not listed.
 
+## 2.2.3 - 2026-12-23
+
+### Fixed
+
+- SMTP smuggling: only `<CRLF>.<CRLF>` ends an email now.
+- An error while handling one SMTP connection no longer stops the whole bot.
+- Silent clients are disconnected after a timeout, and clients that only cause
+  errors are cut off. When all connections are in use, new ones get a temporary
+  error instead of hanging.
+- Emails over the size limit are rejected with a permanent error, so senders
+  stop retrying them.
+
 ## 2.2.2 - 2026-12-23
 
 Dependency updates only.
